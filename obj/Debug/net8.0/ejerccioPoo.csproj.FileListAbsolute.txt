@@ -1,0 +1,14 @@
+C:\Users\juego\OneDrive\Documentos\universidad\CUARTO CICLO\POO\ejerccioPoo\bin\Debug\net8.0\ejerccioPoo.exe
+C:\Users\juego\OneDrive\Documentos\universidad\CUARTO CICLO\POO\ejerccioPoo\bin\Debug\net8.0\ejerccioPoo.deps.json
+C:\Users\juego\OneDrive\Documentos\universidad\CUARTO CICLO\POO\ejerccioPoo\bin\Debug\net8.0\ejerccioPoo.runtimeconfig.json
+C:\Users\juego\OneDrive\Documentos\universidad\CUARTO CICLO\POO\ejerccioPoo\bin\Debug\net8.0\ejerccioPoo.dll
+C:\Users\juego\OneDrive\Documentos\universidad\CUARTO CICLO\POO\ejerccioPoo\bin\Debug\net8.0\ejerccioPoo.pdb
+C:\Users\juego\OneDrive\Documentos\universidad\CUARTO CICLO\POO\ejerccioPoo\obj\Debug\net8.0\ejerccioPoo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\juego\OneDrive\Documentos\universidad\CUARTO CICLO\POO\ejerccioPoo\obj\Debug\net8.0\ejerccioPoo.AssemblyInfoInputs.cache
+C:\Users\juego\OneDrive\Documentos\universidad\CUARTO CICLO\POO\ejerccioPoo\obj\Debug\net8.0\ejerccioPoo.AssemblyInfo.cs
+C:\Users\juego\OneDrive\Documentos\universidad\CUARTO CICLO\POO\ejerccioPoo\obj\Debug\net8.0\ejerccioPoo.csproj.CoreCompileInputs.cache
+C:\Users\juego\OneDrive\Documentos\universidad\CUARTO CICLO\POO\ejerccioPoo\obj\Debug\net8.0\ejerccioPoo.dll
+C:\Users\juego\OneDrive\Documentos\universidad\CUARTO CICLO\POO\ejerccioPoo\obj\Debug\net8.0\refint\ejerccioPoo.dll
+C:\Users\juego\OneDrive\Documentos\universidad\CUARTO CICLO\POO\ejerccioPoo\obj\Debug\net8.0\ejerccioPoo.pdb
+C:\Users\juego\OneDrive\Documentos\universidad\CUARTO CICLO\POO\ejerccioPoo\obj\Debug\net8.0\ejerccioPoo.genruntimeconfig.cache
+C:\Users\juego\OneDrive\Documentos\universidad\CUARTO CICLO\POO\ejerccioPoo\obj\Debug\net8.0\ref\ejerccioPoo.dll
